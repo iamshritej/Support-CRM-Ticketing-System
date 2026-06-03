@@ -87,7 +87,7 @@ export const Layout: React.FC<LayoutProps> = ({ children, currentPage, onNavigat
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-2">
             <p className="text-sm text-gray-500">
-              © 2025 SupportCRM. Built for Datastraw Technologies.
+              © 2026 SupportCRM. Built for Datastraw Technologies.
             </p>
             <div className="flex items-center gap-4 text-sm text-gray-500">
               <span>React + Tailwind CSS</span>
